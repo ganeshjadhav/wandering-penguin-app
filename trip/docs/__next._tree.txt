@@ -1,5 +1,5 @@
 :HL["/wandering-penguin-app/_next/static/chunks/31bs32o9i7rsz.css","style"]
-:HL["/wandering-penguin-app/_next/static/chunks/1_9u7kc4wd811.css","style"]
+:HL["/wandering-penguin-app/_next/static/chunks/04fo2wh9tpby2.css","style"]
 :HL["/wandering-penguin-app/_next/static/media/01c94cf8fbf681f0-s.p.0mh0q1hdow45z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/0419842a3170bddd-s.p.0hv5pa9fvdldx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/0590fcc808dfad70-s.p.2rtd4_em2kmrp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -113,4 +113,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"docs","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"trip","h":96,"c":"$Q2"}]]
-0:{"b":"cCLg0ivJ4dRiC_J__lm2z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cBaZWKPBz7e7uj8BT0rnM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
