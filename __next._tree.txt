@@ -111,4 +111,4 @@
 :HL["/wandering-penguin-app/_next/static/media/fe11330d7288a9ae-s.p.08unp-5_f1nmc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/fe2707e01f0385c2-s.p.0rzafts9fhw6x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"cBaZWKPBz7e7uj8BT0rnM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"E8-kN8RUqkku1vZNG_hHn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
