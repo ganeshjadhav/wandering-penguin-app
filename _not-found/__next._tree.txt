@@ -2,4 +2,4 @@
 :HL["/wandering-penguin-app/_next/static/chunks/0rx268_ptkg1_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"sVw36flg50KtPs2kZneqS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gy7zbHvghAemVONVj3N0l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
