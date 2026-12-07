@@ -1,4 +1,5 @@
-:HL["/wandering-penguin-app/_next/static/chunks/1mq8txsg4uxer.css","style"]
+:HL["/wandering-penguin-app/_next/static/chunks/31bs32o9i7rsz.css","style"]
+:HL["/wandering-penguin-app/_next/static/chunks/0rx268_ptkg1_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"mICddbiJVaJXja5G9WTUA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JFV4oQxIlHkRhtCJoNW4c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
