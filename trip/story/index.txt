@@ -1,30 +1,13 @@
 1:"$Sreact.fragment"
-2:"/wandering-penguin-app/_next/static/chunks/3anm1is_314ki.js"
-3:"/wandering-penguin-app/_next/static/chunks/00z5ibuqtxhne.js"
-4:"/wandering-penguin-app/_next/static/chunks/13kvg3j3lc-eq.js"
-5:I[25259,["$2","$3","$4"],"AppProvider"]
-6:I[4121,["$2","$3","$4"],"Shell"]
-7:I[39756,["$2","$3","$4"],"default"]
-8:I[37457,["$2","$3","$4"],"default"]
-9:I[74614,["$2","$3","$4"],"ServiceWorker"]
-a:I[23621,["$2","$3","$4"],"PortalSession"]
-b:I[4823,["$2","$3","$4"],"AccessGuard"]
-10:I[47257,["$2","$3","$4"],"ClientPageRoot"]
-11:"/wandering-penguin-app/_next/static/chunks/2tubaw6gc7q72.js"
-12:I[73601,["$2","$3","$4","$11"],"default"]
-15:I[97367,["$2","$3","$4"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[97367,["$2","$3","$4"],"$18"]
-1b:"MetadataBoundary"
-1c:I[97367,["$2","$3","$4"],"$1b"]
-1e:I[68027,["$2","$3","$4"],"default",1]
-:HL["/wandering-penguin-app/_next/static/chunks/31bs32o9i7rsz.css","style"]
-:HL["/wandering-penguin-app/_next/static/chunks/1ujdrqe0o6gkv.css","style"]
+c:"/wandering-penguin-app/_next/static/chunks/13kvg3j3lc-eq.js"
+d:"/wandering-penguin-app/_next/static/chunks/0k-imx3e7ji_k.js"
+e:"/wandering-penguin-app/_next/static/chunks/19mwg4dxdg1w6.js"
+f:I[68027,["$c","$d","$e"],"default",1]
+:HL["/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","style"]
+:HL["/wandering-penguin-app/_next/static/chunks/12ahpbh-_34jj.css","style"]
 :HL["/wandering-penguin-app/_next/static/media/01c94cf8fbf681f0-s.p.0mh0q1hdow45z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/0419842a3170bddd-s.p.0hv5pa9fvdldx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/0590fcc808dfad70-s.p.2rtd4_em2kmrp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/wandering-penguin-app/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/082ee41ee36c6cb9-s.p.3f42frf00l82t.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/08e6f22ea8511917-s.p.1jwaqtabaz-m1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/0b90144b82def579-s.p.1dlh4v0meulbg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -74,6 +57,7 @@ b:I[4823,["$2","$3","$4"],"AccessGuard"]
 :HL["/wandering-penguin-app/_next/static/media/5e449244076a586f-s.p.30ah9lebvhxwf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/5eaac0f537510a1f-s.p.2u7ia6dg59fw9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/5ed5d4aba87b0c25-s.p.0er-mb7ckf2du.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wandering-penguin-app/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/5fe2a8508591700b-s.p.2ocgn5f1t_rbs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/61715dc81dd9b4e8-s.p.0ez3bnoxb63ra.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/617d09a93cb7456f-s.p.2nleos27rd6dz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -131,15 +115,88 @@ b:I[4823,["$2","$3","$4"],"AccessGuard"]
 :HL["/wandering-penguin-app/_next/static/media/f872f3d966eabbf6-s.p.3k92o99w2r654.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/fe11330d7288a9ae-s.p.08unp-5_f1nmc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/_next/static/media/fe2707e01f0385c2-s.p.0rzafts9fhw6x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-d:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"Component":"$12","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@13","$@14"]}}],[["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/2tubaw6gc7q72.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-e:[["children",{"s":"story","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
-c:[["children",{"s":"trip","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
-0:{"P":null,"c":["","trip","story",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/31bs32o9i7rsz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1ujdrqe0o6gkv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/3anm1is_314ki.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/wandering-penguin-app/_next/static/chunks/00z5ibuqtxhne.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/wandering-penguin-app/_next/static/chunks/13kvg3j3lc-eq.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-style":"playful","data-paper":"dotted","className":"EAOf-q_variable uVRwAW_variable qPk9qq_variable aGxw5a_variable b93Y0G_variable _6ANrIq_variable _2a8D3a_variable Nr3kSq_variable nEy6Ca_variable Lp6cDG_variable xwIZAq_variable W-c6eq_variable FH_exG_variable oiswsG_variable opxqAq_variable ZfZPPq_variable qPrXwW_variable","children":["$","body",null,{"children":["$","$L5",null,{"children":[["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}]]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/31bs32o9i7rsz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1ujdrqe0o6gkv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"5NIEWBM-FOWQ-1I1SRn8O"}
-d:C
-13:{}
-14:"$f:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#2B2560"}]]
-1f:I[27201,["$2","$3","$4"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Wandering Penguin"}],["$","meta","1",{"name":"description","content":"Family trips: plan together, track spending, keep a diary. Works offline."}],["$","link","2",{"rel":"manifest","href":"/wandering-penguin-app/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Penguin"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/wandering-penguin-app/icons/icon-192.png"}],["$","link","7",{"rel":"apple-touch-icon","href":"/wandering-penguin-app/icons/apple-touch-icon.png"}],["$","$L1f","8",{}]]
+2:Tbe1,(function (BASE, ENABLED) {
+var root = document.documentElement;
+function ready() { root.classList.add("wp-ready"); }
+var KEY = "wp-updating-to";
+try {
+  if (!ENABLED || navigator.onLine === false || !("serviceWorker" in navigator) || !navigator.serviceWorker.controller) {
+    ready();
+  } else if (Date.now() - Number(sessionStorage.getItem("wp-launch-checked") || 0) < 60000 && !sessionStorage.getItem(KEY)) {
+    ready(); // checked a moment ago: a quick refresh opens straight away
+  } else {
+    root.classList.add("wp-checking");
+    var within = function (p, ms) { return Promise.race([p, new Promise(function (r) { setTimeout(function () { r(null); }, ms); })]); };
+    var get = function (url, ms) {
+      var ctl = typeof AbortController === "function" ? new AbortController() : null;
+      var t = setTimeout(function () { if (ctl) ctl.abort(); }, ms);
+      return fetch(url, { cache: "no-store", signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { return j && typeof j.version === "string" ? j.version : null; })
+        .catch(function () { return null; })
+        .then(function (v) { clearTimeout(t); return v; });
+    };
+    var open = function () { sessionStorage.setItem("wp-launch-checked", String(Date.now())); ready(); };
+    var safety = setTimeout(ready, 30000); // never keep the splash up for long, whatever happens
+    Promise.all([get(BASE + "build.json", 2500), get(BASE + "version.json?check=" + Date.now(), 3000)]).then(function (v) {
+      var running = v[0], latest = v[1];
+      if (!running || !latest) { clearTimeout(safety); return open(); } // unreachable: open with what we have
+      if (running === latest) { sessionStorage.removeItem(KEY); clearTimeout(safety); return open(); }
+      if (sessionStorage.getItem(KEY) === latest) {
+        // Already tried this version this session and still run the old one (the site may not have caught up).
+        sessionStorage.removeItem(KEY); clearTimeout(safety); return open();
+      }
+      sessionStorage.setItem(KEY, latest);
+      root.classList.add("wp-updating");
+      return navigator.serviceWorker.getRegistration(BASE).catch(function () { return null; }).then(function (reg) {
+        if (!reg) return null;
+        return within(reg.update().catch(function () { return null; }), 6000).then(function () {
+          // Let the new offline copy finish installing, so the reload opens it.
+          var w = reg.installing || reg.waiting;
+          if (!w) return null;
+          return within(new Promise(function (r) {
+            navigator.serviceWorker.addEventListener("controllerchange", function () { r(); }, { once: true });
+            w.addEventListener("statechange", function () { if (w.state === "activated" || w.state === "redundant") r(); });
+          }), 15000);
+        });
+      }).then(function () { location.reload(); });
+    }).catch(function () { clearTimeout(safety); ready(); });
+  }
+} catch (e) { ready(); }
+})("/wandering-penguin-app/", true);6:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$La","p":false,"v":null}}]]
+7:[["children",{"s":"story","h":512,"d":{"r":"$L8","p":false,"v":"$6"},"c":"$Q9"}]]
+4:[["children",{"s":"trip","h":512,"d":{"r":"$L5","p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","trip","story",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/12ahpbh-_34jj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/13kvg3j3lc-eq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/wandering-penguin-app/_next/static/chunks/0k-imx3e7ji_k.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/wandering-penguin-app/_next/static/chunks/19mwg4dxdg1w6.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-style":"playful","data-paper":"dotted","className":"EAOf-q_variable uVRwAW_variable qPk9qq_variable aGxw5a_variable b93Y0G_variable _6ANrIq_variable _2a8D3a_variable Nr3kSq_variable nEy6Ca_variable Lp6cDG_variable xwIZAq_variable W-c6eq_variable FH_exG_variable oiswsG_variable opxqAq_variable ZfZPPq_variable qPrXwW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],"$L3"]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$Lb","p":false,"v":null}},"m":"$undefined","G":["$f",["$L10","$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1VC5d-zZTX1L9Uqr0Ep9t"}
+12:I[25259,["$c","$d","$e"],"AppProvider"]
+13:I[4121,["$c","$d","$e"],"Shell"]
+14:I[39756,["$c","$d","$e"],"default"]
+15:I[37457,["$c","$d","$e"],"default"]
+16:I[74614,["$c","$d","$e"],"ServiceWorker"]
+17:I[69297,["$c","$d","$e"],"UpdateBar"]
+18:I[23621,["$c","$d","$e"],"PortalSession"]
+19:I[4823,["$c","$d","$e"],"AccessGuard"]
+1a:I[47257,["$c","$d","$e"],"ClientPageRoot"]
+1b:"/wandering-penguin-app/_next/static/chunks/2tubaw6gc7q72.js"
+1c:I[73601,["$c","$d","$e","$1b"],"default"]
+1f:I[97367,["$c","$d","$e"],"OutletBoundary"]
+20:"$Sreact.suspense"
+22:"ViewportBoundary"
+23:I[97367,["$c","$d","$e"],"$22"]
+25:"MetadataBoundary"
+26:I[97367,["$c","$d","$e"],"$25"]
+:HL["/wandering-penguin-app/stickers/logo.png","image"]
+3:["$","body",null,{"children":[["$","div",null,{"id":"wp-splash","aria-live":"polite","children":[["$","img",null,{"src":"/wandering-penguin-app/stickers/logo.png","alt":"Wandering Penguin"}],["$","p",null,{"className":"wp-splash-update","children":"Updating the app…"}]]}],["$","$L12",null,{"children":[["$","$L13",null,{"children":["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}]]}]]}]
+5:["$","$1","c",{"children":[null,["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":[null,["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[["$","$L1a",null,{"Component":"$1c","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1d","$@1e"]}}],[["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/2tubaw6gc7q72.js","async":true,"nonce":"$undefined"}]],["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
+b:["$","$1","h",{"children":[null,["$","$L23",null,{"children":"$L24"}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":"$L27"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+10:["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/12ahpbh-_34jj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+6:C
+1d:{}
+1e:"$a:props:children:0:props:serverProvidedParams:params"
+24:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#2B2560"}]]
+28:I[27201,["$c","$d","$e"],"IconMark"]
+21:null
+27:[["$","title","0",{"children":"Wandering Penguin"}],["$","meta","1",{"name":"description","content":"Family trips: plan together, track spending, keep a diary. Works offline."}],["$","link","2",{"rel":"manifest","href":"/wandering-penguin-app/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Penguin"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/wandering-penguin-app/icons/icon-192.png"}],["$","link","7",{"rel":"apple-touch-icon","href":"/wandering-penguin-app/icons/apple-touch-icon.png"}],["$","$L28","8",{}]]
