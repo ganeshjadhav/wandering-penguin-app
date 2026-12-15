@@ -112,4 +112,4 @@
 :HL["/wandering-penguin-app/_next/static/media/fe2707e01f0385c2-s.p.0rzafts9fhw6x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wandering-penguin-app/stickers/logo.png","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"Qvx8_PFFD_Gj0HC1RO7b4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"1MYvxAC7IlJMuNccaRpfN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
