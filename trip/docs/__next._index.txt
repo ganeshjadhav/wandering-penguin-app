@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 :HL["/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","style"]
-:HL["/wandering-penguin-app/_next/static/chunks/12ahpbh-_34jj.css","style"]
+:HL["/wandering-penguin-app/_next/static/chunks/4015_3jexw3_z.css","style"]
 2:Tbe1,(function (BASE, ENABLED) {
 var root = document.documentElement;
 function ready() { root.classList.add("wp-ready"); }
@@ -50,10 +50,10 @@ try {
   }
 } catch (e) { ready(); }
 })("/wandering-penguin-app/", true);5:X
-0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/12ahpbh-_34jj.css","precedence":"next"}],["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/3hcundgj4z_23.js","async":true}],["$","script","script-1",{"src":"/wandering-penguin-app/_next/static/chunks/0k-imx3e7ji_k.js","async":true}],["$","script","script-2",{"src":"/wandering-penguin-app/_next/static/chunks/19mwg4dxdg1w6.js","async":true}]],["$","html",null,{"lang":"en","data-style":"playful","data-paper":"dotted","className":"EAOf-q_variable uVRwAW_variable qPk9qq_variable aGxw5a_variable b93Y0G_variable _6ANrIq_variable _2a8D3a_variable Nr3kSq_variable nEy6Ca_variable Lp6cDG_variable xwIZAq_variable W-c6eq_variable FH_exG_variable oiswsG_variable opxqAq_variable ZfZPPq_variable qPrXwW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],"$L3"]}]]}],"p":"$@4","v":null,"s":"$5"}}},"u":"$@6","b":"1MYvxAC7IlJMuNccaRpfN"}
-7:"/wandering-penguin-app/_next/static/chunks/3hcundgj4z_23.js"
-8:"/wandering-penguin-app/_next/static/chunks/0k-imx3e7ji_k.js"
-9:"/wandering-penguin-app/_next/static/chunks/19mwg4dxdg1w6.js"
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/1oss1378iqzz-.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/wandering-penguin-app/_next/static/chunks/4015_3jexw3_z.css","precedence":"next"}],["$","script","script-0",{"src":"/wandering-penguin-app/_next/static/chunks/1ggkq0-czndpj.js","async":true}],["$","script","script-1",{"src":"/wandering-penguin-app/_next/static/chunks/2z6zkt78x7dxs.js","async":true}],["$","script","script-2",{"src":"/wandering-penguin-app/_next/static/chunks/123qol4z4i2rh.js","async":true}]],["$","html",null,{"lang":"en","data-style":"playful","data-paper":"dotted","className":"EAOf-q_variable uVRwAW_variable qPk9qq_variable aGxw5a_variable b93Y0G_variable _6ANrIq_variable _2a8D3a_variable Nr3kSq_variable nEy6Ca_variable Lp6cDG_variable xwIZAq_variable W-c6eq_variable FH_exG_variable oiswsG_variable opxqAq_variable ZfZPPq_variable qPrXwW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],"$L3"]}]]}],"p":"$@4","v":null,"s":"$5"}}},"u":"$@6","b":"Z2DIAbrTYAuHllrwFD0b8"}
+7:"/wandering-penguin-app/_next/static/chunks/1ggkq0-czndpj.js"
+8:"/wandering-penguin-app/_next/static/chunks/2z6zkt78x7dxs.js"
+9:"/wandering-penguin-app/_next/static/chunks/123qol4z4i2rh.js"
 a:I[25259,["$7","$8","$9"],"AppProvider"]
 b:I[4121,["$7","$8","$9"],"Shell"]
 c:I[39756,["$7","$8","$9"],"default"]
